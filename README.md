@@ -1,3 +1,5 @@
+**This repository is a fork of the Tessera repository, adding support for the CrowPanel ESP Terminal (ESP32 3.5-inch 480×320 Parallel RGB Touch Display), along with a few additional feature improvements.**
+>
 > [!IMPORTANT]
 > # LOOKING FOR FUNDING
 >
